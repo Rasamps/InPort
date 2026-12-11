@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data/*.json
+data/*.log
+data/*.tmp
+data/preview/
+.venv/
